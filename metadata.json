@@ -1,0 +1,6 @@
+{
+  "name": "Society Fund Transparency Dashboard",
+  "description": "Real-time fund tracking, income & expense ledger, budget variance, and audit-ready financial reporting for housing societies and resident welfare associations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

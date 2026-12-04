@@ -1,0 +1,6 @@
+*.js linguist-language=JavaScript
+*.jsx linguist-language=JavaScript
+Society_Fund_Transparency_Project_Report.pdf linguist-documentation
+PROJECT_DOCUMENTATION.md linguist-documentation
+DEPLOYMENT.md linguist-documentation
+README.md linguist-documentation
